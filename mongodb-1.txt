@@ -1,0 +1,62 @@
+
+
+CMD me likho:
+
+cd C:\Users\Hp\Downloads\mongosh-2.5.8-win32-x64\mongosh-2.5.8-win32-x64\bin
+mongosh.exe
+
+
+
+
+
+quit la bad (mongosh)-------------------------------------------------------------------------------clear(ctrl+L)
+
+
+
+
+Windows
+We have to set up 2 things :
+1. MongoDB Community Server
+2. MongoDB Shell
+Youtube video (for Complete Installation help) :
+https://www.youtube.com/watch?v=h2x6BmUi5zQ
+For MongoDB Community Server
+Go to link : https://www.mongodb.com/try/download/community
+
+For MongoDB Shell
+Go to link : https://www.mongodb.com/try/download/community
+
+
+--------------------------------------------------------------------------------------------------------
+temp database(test)
+1-show dbs(all)
+1-db(recent database)
+2-use college(switched to new database temporary)
+3-show collections(tables)
+4-db.student.insertOne({name:"zumer",age:12,marks:100})
+5- db.student.find()  (table data)
+6-db.student.insertMany([{name:"wahab",age:22,marks:33},{name:"wahib",age:33,marks:55}])
+
+7-db.student.find({age:12})  ----(array)
+8-db.student.findOne({age:12})-----(single  actual document)
+9- db.student.find({age:12,marks:100})
+10- db.student.find({marks:{$gt:50}})-----greaterthan
+11- db.student.find({marks:{$in:[55,100]}})----------(yh 55 yh 100)
+12- db.student.find({ $or:[{marks:{$gt:50}},{age:12}] })-----------OR operator
+13-db.student.updateOne({name:"zumer"},{$set:{marks:0}})---------filer(update)
+14-db.student.updateMany({name:"zumer"},{$set:{marks:0}})---------filer(update all)
+15-db.student.replaceOne({name:"zumer"},{name:zeba,age:18,marks:22}})---------filer(replace the whole document)
+16-db.student.insertOne({name:"subhan",performance:{marks:99,age:222}})--------nested
+17-db.student.find({"performance.marks:99})-------------nested(find)
+18-db.student.deleteOne({name:"zumer"})
+19-db.student.deleteMany({marks:{$lt:70}})
+20-db.student.deleteMany({})------------------------sab rows del
+21-db.dropDatabase()
+
+--------------------------------------------------------------------------------------------------
+document {} 1 row
+collection mtlab tables
+
+
+-------------------------------------------------------------------------------------------------------
+https://www.mongodb.com/docs/manual/crud/
